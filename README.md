@@ -14,7 +14,7 @@ A simple and secure command-line password generator written in Rust.
 Make sure you have Rust installed. Then:
 ```bash
 git clone https://github.com/arefxv/rust-password-generator
-cd password-generator
+cd rust-password-generator
 cargo build --release
 ```
 
